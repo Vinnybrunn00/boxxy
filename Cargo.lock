@@ -1010,6 +1010,7 @@ dependencies = [
  "anyhow",
  "boxxy-agent",
  "boxxy-claw-protocol",
+ "boxxy-db",
  "boxxy-keybindings",
  "boxxy-mcp",
  "boxxy-preferences",
